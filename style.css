@@ -100,3 +100,16 @@ footer a{color:var(--ciano)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
 .card-arte{height:220px;padding:0}.card-arte img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}.card:hover .card-arte img{transform:scale(1.06)}
+
+/* Parallax estilo site jovem */
+.formas{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.formas i{position:absolute;border:2px solid rgba(34,211,238,.35);will-change:transform}
+.formas i:nth-child(1){width:90px;height:90px;border-radius:22px;top:16%;left:4%;transform:rotate(18deg)}
+.formas i:nth-child(2){width:54px;height:54px;border-radius:50%;border-color:rgba(167,139,250,.45);top:30%;right:6%}
+.formas i:nth-child(3){width:70px;height:70px;border-radius:16px;border-color:rgba(74,222,128,.4);top:62%;left:7%}
+.formas i:nth-child(4){width:44px;height:44px;border-radius:12px;border-color:rgba(244,114,182,.45);top:76%;right:9%}
+.formas i:nth-child(5){width:120px;height:120px;border-radius:50%;border-color:rgba(47,123,255,.3);top:48%;right:38%}
+[data-parallax]{will-change:transform}
+.card-arte img{height:118%;margin-top:-9%}
+.revelar{opacity:0;transform:translateY(34px);transition:opacity .7s ease,transform .7s ease}
+.revelar.visivel{opacity:1;transform:none}
