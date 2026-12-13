@@ -137,3 +137,5 @@ figcaption{padding:13px 18px;color:var(--muted);font-size:.9rem}
 .credito{color:var(--muted);font-size:.88rem}
 .materiais-grade{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
 .galeria-maior{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+
+.galeria figure,.sobre-foto{transform:none!important}.galeria img{aspect-ratio:4/3}
