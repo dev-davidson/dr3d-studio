@@ -56,3 +56,5 @@
   }, { threshold: 0.12 });
   alvos.forEach(function (el) { observador.observe(el); });
 })();
+
+var anoEl=document.getElementById('ano'); if(anoEl) anoEl.textContent=new Date().getFullYear();
